@@ -6,6 +6,34 @@
 <title>CBSE CGPA to Percentage Calculator — CGPA × 9.5</title>
 <meta name="description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
 <link rel="canonical" href="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
+<meta property="og:title" content="CBSE CGPA to Percentage Calculator — CGPA × 9.5">
+<meta property="og:description" content="Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/">
 <meta name="google-adsense-account" content="ca-pub-2902639928261996">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
 
@@ -31,6 +59,8 @@ footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:1
 .row{display:flex;gap:12px}.row>div{flex:1}
 @media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CBSE CGPA to Percentage Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://apps.visionquantech.com/student-tools/cbse-cgpa-to-percentage/", "description": "Convert CBSE CGPA to percentage with the official formula (CGPA × 9.5). Free, instant, works in your browser. Includes conversion table and worked examples."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the same CGPA give a different percentage at another university?", "acceptedAnswer": {"@type": "Answer", "text": "Each university publishes its own conversion. CBSE uses CGPA × 9.5; another university may use a different offset or none at all."}}, {"@type": "Question", "name": "Is this the official percentage for my degree?", "acceptedAnswer": {"@type": "Answer", "text": "The formula above is the published conversion for CBSE. For anything legally binding — a job verification, visa or PSU application — use the percentage on your transcript or a conversion certificate from the university."}}, {"@type": "Question", "name": "What CGPA do I need for 60%?", "acceptedAnswer": {"@type": "Answer", "text": "Use the target box below — the calculator works backwards too."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -41,9 +71,10 @@ footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:1
 <label for="cgpa">Your CGPA (out of 10)</label>
 <input type="number" id="cgpa" min="0" max="10" step="0.01" value="8.2" oninput="calc()">
 
-<button onclick="calc()">Calculate percentage</button>
-<div class="result" id="out"></div>
+<button onclick="calc(true)">Calculate percentage</button>
+<div class="result" id="out" aria-live="polite"></div>
 <div class="muted" id="formula"></div>
+<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="sec" type="button" onclick="copyResult(this)">Copy result</button><button class="sec" type="button" onclick="shareResult()">Share on WhatsApp</button></div>
 </div>
 <div class="formula"><b>Formula:</b> Percentage = CGPA × 9.5 <span class="muted">(Class 10 / 12)</span></div>
 <div class="note">CBSE's official rule is Percentage = CGPA × 9.5 (Circular 24/2010). CBSE found the average percentage of students in the 91–100 band was about 95, so 9.5 is the factor that maps a CGPA back to an approximate percentage.</div>
@@ -53,6 +84,8 @@ footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:1
 <table><tr><th>CGPA</th><th>Percentage</th></tr><tr><td>5.0</td><td>47.5%</td></tr><tr><td>5.5</td><td>52.2%</td></tr><tr><td>6.0</td><td>57.0%</td></tr><tr><td>6.5</td><td>61.8%</td></tr><tr><td>7.0</td><td>66.5%</td></tr><tr><td>7.5</td><td>71.2%</td></tr><tr><td>8.0</td><td>76.0%</td></tr><tr><td>8.5</td><td>80.8%</td></tr><tr><td>9.0</td><td>85.5%</td></tr><tr><td>9.5</td><td>90.2%</td></tr><tr><td>10.0</td><td>95.0%</td></tr></table>
 <h2>What class is my percentage?</h2>
 <p>Most Indian universities use roughly: 75% and above — First Class with Distinction; 60–75% — First Class; 50–60% — Second Class; below 50% — Pass. These bands are indicative — your university's own rules decide the class on your degree.</p>
+<h2>How it works</h2>
+<ol><li>Enter the CGPA printed on your marksheet (0–10).</li><li>Pick the scheme or regulation printed on your marksheet — the formula changes with it, and the wrong scheme can shift your percentage by up to 7.5 points.</li><li>Your percentage appears instantly. Use the target box to work backwards from a percentage, and the planner below to see what SGPA next semester needs to be.</li></ol>
 <div class="faq"><h2>Frequently asked questions</h2>
 <p><b>Why does the same CGPA give a different percentage at another university?</b><br>Each university publishes its own conversion. CBSE uses CGPA × 9.5; another university may use a different offset or none at all.</p>
 <p><b>Is this the official percentage for my degree?</b><br>The formula above is the published conversion for CBSE. For anything legally binding — a job verification, visa or PSU application — use the percentage on your transcript or a conversion certificate from the university.</p>
@@ -60,26 +93,60 @@ footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:1
 <div class="card"><label for="target">Target percentage — what CGPA do I need?</label>
 <input type="number" id="target" min="0" max="100" step="0.1" value="60" oninput="rev()">
 <div class="result" id="revout" style="font-size:18px"></div></div>
+<div class="card"><h2 style="margin-top:0">What SGPA do I need next semester?</h2>
+<p class="muted">Target planner — the SGPA you need next semester to reach your target CGPA.</p>
+<div class="row"><div><label for="cur">Current CGPA</label><input type="number" id="cur" min="0" max="10" step="0.01" value="8.0"></div><div><label for="done">Credits completed</label><input type="number" id="done" min="0" step="1" value="100"></div></div>
+<div class="row"><div><label for="nxt">Next semester credits</label><input type="number" id="nxt" min="1" step="1" value="25"></div><div><label for="tgt">Target CGPA</label><input type="number" id="tgt" min="0" max="10" step="0.01" value="8.5"></div></div>
+<button onclick="plan()">What SGPA do I need?</button>
+<div class="result" id="planout" style="font-size:18px" aria-live="polite"></div></div>
+<div class="card"><h2 style="margin-top:0">Recent calculations</h2>
+<p class="muted">Saved only in this browser (localStorage) — nothing is uploaded or stored on our servers.</p>
+<ul class="hist" id="hist-list" style="list-style:none;padding:0;margin:8px 0"></ul>
+<button class="sec" type="button" onclick="VQHist.clear('cbse-cgpa-to-percentage')">Clear history</button></div>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2902639928261996" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 <h2>Other universities</h2>
 <div class="grid"><a class="tile" href="/student-tools/vtu-cgpa-to-percentage/"><b>VTU</b>VTU CGPA to Percentage</a><a class="tile" href="/student-tools/mumbai-university-cgpa-to-percentage/"><b>Mumbai University</b>Mumbai University CGPA to Percentage</a><a class="tile" href="/student-tools/gtu-cgpa-to-percentage/"><b>GTU</b>GTU CGPA to Percentage</a><a class="tile" href="/student-tools/sppu-cgpa-to-percentage/"><b>SPPU</b>SPPU CGPA to Percentage</a><a class="tile" href="/student-tools/aktu-cgpa-to-percentage/"><b>AKTU</b>AKTU CGPA to Percentage</a><a class="tile" href="/student-tools/anna-university-cgpa-to-percentage/"><b>Anna University</b>Anna University CGPA to Percentage</a><a class="tile" href="/student-tools/ktu-cgpa-to-percentage/"><b>KTU</b>KTU CGPA to Percentage</a><a class="tile" href="/student-tools/makaut-cgpa-to-percentage/"><b>MAKAUT</b>MAKAUT CGPA to Percentage</a><a class="tile" href="/student-tools/jntuh-cgpa-to-percentage/"><b>JNTUH</b>JNTUH CGPA to Percentage</a><a class="tile" href="/student-tools/delhi-university-cgpa-to-percentage/"><b>Delhi University</b>Delhi University CGPA to Percentage</a><a class="tile" href="/student-tools/rgpv-cgpa-to-percentage/"><b>RGPV</b>RGPV CGPA to Percentage</a><a class="tile" href="/student-tools/bput-cgpa-to-percentage/"><b>BPUT</b>BPUT CGPA to Percentage</a><a class="tile" href="/student-tools/calcutta-university-cgpa-to-percentage/"><b>Calcutta University</b>Calcutta University CGPA to Percentage</a><a class="tile" href="/student-tools/vit-cgpa-to-percentage/"><b>VIT</b>VIT CGPA to Percentage</a></div>
+<script src="../vq-extra.js"></script>
 <script src="../cgpa.js"></script>
 <script>
 var EXPRS = ["cgpa * 9.5"];
+var FORMULAS = null;
+var MODE = 'linear';
+var UNI = 'CBSE';
+var SLUG = 'cbse-cgpa-to-percentage';
 function expr(){ var s=document.getElementById('scheme'); return s ? EXPRS[+s.selectedIndex] : EXPRS[0]; }
-function calc(){ var v=parseFloat(document.getElementById('cgpa').value);
-  if(isNaN(v)||v<0||v>10){ document.getElementById('out').textContent='Enter a CGPA between 0 and 10.'; return; }
-  var p=VQCGPA.convert(v, expr());
-  document.getElementById('out').innerHTML=p.toFixed(1)+'% <small>for CGPA '+v.toFixed(2)+'</small>';
-  document.getElementById('formula').textContent='Formula: Percentage = '+expr().replace(/cgpa/g,'CGPA');
-}
-function rev(){ var t=parseFloat(document.getElementById('target').value);
-  if(isNaN(t)){ document.getElementById('revout').textContent=''; return; }
-  var c=VQCGPA.reverse(t, expr());
-  document.getElementById('revout').textContent = c===null ? 'Not reachable with this formula.' : 'You need CGPA '+c.toFixed(2)+' for '+t+'%.';
-}
-calc(); rev();
+function exprIdx(){ var s=document.getElementById('scheme'); return s ? +s.selectedIndex : 0; }
+function schemeLabel(){ var s=document.getElementById('scheme'); return s ? s.options[s.selectedIndex].text : EXPRS[0]; }
+function fwd(v,e){ if(MODE==='sppu') return VQCGPA.sppu(v); if(MODE==='mumbai') return e==='mumbai-eng' ? VQCGPA.mumbaiEng(v) : VQCGPA.mumbaiCbcs(v); return VQCGPA.convert(v,e); }
+function bwd(t,e){ if(MODE==='sppu') return VQCGPA.sppuRev(t); if(MODE==='mumbai') return e==='mumbai-eng' ? VQCGPA.mumbaiEngRev(t) : VQCGPA.mumbaiCbcsRev(t); return VQCGPA.reverse(t,e); }
+function formulaText(e){ if(FORMULAS) return FORMULAS[exprIdx()]; return 'Percentage = '+e.replace(/cgpa/g,'CGPA'); }
+var lastResult='';
+function calc(record){ var inp=document.getElementById('cgpa'); var raw=inp.value.trim(); var v=parseFloat(raw); var out=document.getElementById('out');
+  if(raw===''||isNaN(v)){ out.textContent='Enter your CGPA first — a number between 0 and 10.'; lastResult=''; return; }
+  if(v<0||v>10){ out.textContent='CGPA must be between 0 and 10 — check the number on your marksheet.'; lastResult=''; return; }
+  var p=fwd(v,expr());
+  if(p===null||isNaN(p)){ out.textContent='This CGPA has no percentage under the selected rule — check your scheme (SPPU grades start at CGPA 4.0).'; lastResult=''; return; }
+  lastResult=UNI+' CGPA '+v.toFixed(2)+' ('+schemeLabel()+') = '+p.toFixed(1)+'%';
+  out.innerHTML=p.toFixed(1)+'% <small>for CGPA '+v.toFixed(2)+'</small>';
+  document.getElementById('formula').textContent='Formula: '+formulaText(expr());
+  if(record) VQHist.record(SLUG,lastResult);
+  rev(); }
+function rev(){ var t=parseFloat(document.getElementById('target').value); var el=document.getElementById('revout');
+  if(isNaN(t)){ el.textContent=''; return; }
+  if(t<0||t>100){ el.textContent='Enter a percentage between 0 and 100.'; return; }
+  var c=bwd(t,expr());
+  el.textContent = (c===null||isNaN(c)) ? 'Not reachable with this formula.' : 'You need CGPA '+c.toFixed(2)+' for '+t+'%.'+(MODE==='mumbai' ? ' (Approximate — the official result rounds up.)' : ''); }
+function copyResult(btn){ if(!lastResult){ document.getElementById('out').textContent='Calculate first, then copy.'; return; } VQShare.copy(lastResult+' — via VisionQuantech Student Tools', btn); }
+function shareResult(){ if(!lastResult){ document.getElementById('out').textContent='Calculate first, then share.'; return; } VQShare.whatsapp(lastResult+' — via VisionQuantech Student Tools'); }
+function plan(){ var cur=parseFloat(document.getElementById('cur').value), done=parseFloat(document.getElementById('done').value), nxt=parseFloat(document.getElementById('nxt').value), tgt=parseFloat(document.getElementById('tgt').value); var el=document.getElementById('planout');
+  var r=VQCGPA.requiredSgpa(cur,done,nxt,tgt);
+  if(r===null){ el.textContent='Check your numbers — CGPA 0–10, credits completed 0 or more, next-semester credits above 0.'; return; }
+  if(r>10){ el.textContent='Not possible: you would need SGPA '+r.toFixed(2)+' next semester, above the maximum 10. Lower your target or add more credits.'; return; }
+  if(r<0){ el.textContent='Already there — even SGPA 0 next semester keeps you at or above '+tgt.toFixed(2)+'.'; return; }
+  el.textContent='You need SGPA '+r.toFixed(2)+' next semester to reach CGPA '+tgt.toFixed(2)+'.';
+  VQHist.record(SLUG,'Target CGPA '+tgt.toFixed(2)+' needs next-sem SGPA '+r.toFixed(2)); }
+calc(false); VQHist.render(SLUG);
 </script>
 
 <footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
