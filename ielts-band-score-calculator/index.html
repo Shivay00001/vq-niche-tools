@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Band Score Calculator — Overall, Raw Score & Target Planner</title>
+<meta name="description" content="Free IELTS band score calculator: overall band from your four skills with official rounding, Listening/Reading raw score (out of 40) to band, and a target planner. Works in your browser.">
+<link rel="canonical" href="https://apps.visionquantech.com/ielts-band-score-calculator/">
+<meta name="google-adsense-account" content="ca-pub-2902639928261996">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
+
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;color:#0A1428;background:#fff;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#2B5CE6}.top{font-size:14px;color:#5b6b82}.top a{text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lede{font-size:17px;color:#33415c}.muted{color:#5b6b82;font-size:14px}
+.card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
+button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+.result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
+.formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
+.tile:hover{border-color:#2B5CE6}.tile b{display:block;color:#2B5CE6}
+.faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
+footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
+.row{display:flex;gap:12px}.row>div{flex:1}
+@media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
+<h1>IELTS Band Score Calculator</h1>
+<p class="lede">Work out your IELTS overall band from your four skill scores, convert Listening and Reading raw scores (out of 40) to bands, or plan what you need for a target band. Uses the official rounding rules.</p>
+<div class="card">
+<h3 style="margin-top:0">Overall band from skill scores</h3>
+<div class="row">
+<div><label for="l">Listening</label><select id="l"></select></div>
+<div><label for="r">Reading</label><select id="r"></select></div>
+<div><label for="w">Writing</label><select id="w"></select></div>
+<div><label for="s">Speaking</label><select id="s"></select></div>
+</div>
+<button onclick="calcOverall()">Calculate overall band</button>
+<div class="result" id="oout"></div>
+<div class="muted" id="odet"></div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Raw score to band (Listening &amp; Reading, out of 40)</h3>
+<div class="row">
+<div><label for="sec">Section</label><select id="sec">
+<option value="listening">Listening</option>
+<option value="academic">Academic Reading</option>
+<option value="gt">General Training Reading</option>
+</select></div>
+<div><label for="raw">Correct answers (0–40)</label><input type="number" id="raw" min="0" max="40" value="30"></div>
+</div>
+<button onclick="calcRaw()">Convert to band</button>
+<div class="result" id="rout"></div>
+<div class="muted">Indicative table published by IELTS — individual test versions vary by a mark or two. Below band 4.0 there is no published conversion.</div>
+</div>
+<div class="card">
+<h3 style="margin-top:0">Target planner — what must I score?</h3>
+<p class="muted">Enter your target overall band and the three skill scores you already have. The planner tells you the minimum band you need in the fourth skill.</p>
+<div class="row">
+<div><label for="tgt">Target overall band</label><select id="tgt"></select></div>
+<div><label for="k1">Known skill 1</label><select class="k"></select></div>
+</div>
+<div class="row">
+<div><label for="k2">Known skill 2</label><select class="k"></select></div>
+<div><label for="k3">Known skill 3</label><select class="k"></select></div>
+</div>
+<button onclick="calcPlan()">What do I need?</button>
+<div class="result" id="pout"></div>
+<div class="muted" id="pdet"></div>
+</div>
+<h2>How IELTS rounding works</h2>
+<p>Your overall band is the average of the four skill bands, rounded to the nearest half band. An average ending in .25 rounds <b>up</b> to the next half band, and one ending in .75 rounds <b>up</b> to the next whole band. Examples: 6.5 + 6.5 + 5.0 + 7.0 = 6.25 → <b>6.5</b>; 7.0 + 7.0 + 6.5 + 6.5 = 6.75 → <b>7.0</b>; 6.5 + 6.5 + 6.5 + 6.0 = 6.375 → <b>6.5</b>.</p>
+<h2>What your band means (CEFR, approximate)</h2>
+<table><tr><th>Band</th><th>CEFR level</th><th>Meaning</th></tr>
+<tr><td>9.0</td><td>C2</td><td>Expert user</td></tr>
+<tr><td>7.0–8.5</td><td>C1</td><td>Good to very good user — most universities ask for 6.5–7.5</td></tr>
+<tr><td>5.5–6.5</td><td>B2</td><td>Competent user — most immigration minimums sit here</td></tr>
+<tr><td>4.0–5.0</td><td>B1</td><td>Modest user</td></tr>
+<tr><td>Below 4.0</td><td>A2–A1</td><td>Basic user</td></tr></table>
+__AD__
+<script src="./ielts.js"></script>
+<script>
+var BANDS=['0','0.5','1','1.5','2','2.5','3','3.5','4','4.5','5','5.5','6','6.5','7','7.5','8','8.5','9'];
+function fill(id, def){ var el=document.getElementById(id);
+  el.innerHTML=BANDS.map(function(b){ return '<option'+(b===def?' selected':'')+'>'+b+'</option>'; }).join(''); }
+['l','r','w','s'].forEach(function(id){ fill(id,'7'); });
+fill('tgt','7');
+Array.prototype.forEach.call(document.querySelectorAll('.k'), function(el){ fill.call(null, el.id, '7'); });
+function calcOverall(){ var v=['l','r','w','s'].map(function(id){ return parseFloat(document.getElementById(id).value); });
+  var b=VQIELTS.overallBand(v[0],v[1],v[2],v[3]);
+  var avg=((v[0]+v[1]+v[2]+v[3])/4).toFixed(3);
+  document.getElementById('oout').textContent='Overall band '+b.toFixed(1);
+  document.getElementById('odet').textContent='Average '+avg+' → rounded to '+b.toFixed(1)+' (official rounding). CEFR level: '+VQIELTS.cefr(b)+'.'; }
+function calcRaw(){ var sec=document.getElementById('sec').value;
+  var raw=parseInt(document.getElementById('raw').value,10);
+  var b=VQIELTS.rawToBand(sec,raw);
+  document.getElementById('rout').textContent = b===null ? 'Below band 4.0 — no published conversion for '+raw+'/40.' : 'Band '+b.toFixed(1)+' (indicative)'; }
+function calcPlan(){ var tgt=parseFloat(document.getElementById('tgt').value);
+  var k=Array.prototype.map.call(document.querySelectorAll('.k'), function(e){ return parseFloat(e.value); });
+  var need=VQIELTS.requiredFourth(tgt,k);
+  document.getElementById('pout').textContent = need===null ? 'Not possible — even a 9.0 in the fourth skill cannot reach '+tgt.toFixed(1)+'.' : 'You need at least '+need.toFixed(1)+' in the fourth skill.';
+  document.getElementById('pdet').textContent = need===null ? 'Raise one of your known scores, or lower the target.' : 'With '+k.join(', ')+' and '+need.toFixed(1)+', your overall reaches '+tgt.toFixed(1)+'.'; }
+calcOverall();
+</script>
+
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+</div>
+</body>
+</html>
