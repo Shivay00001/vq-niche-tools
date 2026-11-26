@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGPA to Percentage Calculator — All Universities | Student Tools</title>
+<meta name="description" content="Convert CGPA to percentage for VTU, Mumbai, GTU, SPPU, AKTU, Anna, KTU, MAKAUT, JNTU, DU, RGPV, BPUT and more — each with its official formula. Plus SGPA and attendance calculators. Free, in your browser.">
+<link rel="canonical" href="https://apps.visionquantech.com/student-tools/">
+<meta name="google-adsense-account" content="ca-pub-2902639928261996">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
+
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;color:#0A1428;background:#fff;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#2B5CE6}.top{font-size:14px;color:#5b6b82}.top a{text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lede{font-size:17px;color:#33415c}.muted{color:#5b6b82;font-size:14px}
+.card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
+button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+.result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
+.formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
+.tile:hover{border-color:#2B5CE6}.tile b{display:block;color:#2B5CE6}
+.faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
+footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
+.row{display:flex;gap:12px}.row>div{flex:1}
+@media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
+<h1>CGPA to Percentage Calculator</h1>
+<p class="lede">CGPA to percentage, SGPA and attendance — every calculator a student needs, in one place. Pick your university: each one uses its own published formula, so the same CGPA means a different percentage at different universities.</p>
+<div class="card">
+<label for="uni">Your university / board</label>
+<select id="uni" onchange="syncScheme()"><option value="0">VTU — Visvesvaraya Technological University, Belagavi</option><option value="1">Mumbai University — University of Mumbai</option><option value="2">GTU — Gujarat Technological University, Ahmedabad</option><option value="3">SPPU — Savitribai Phule Pune University, Pune</option><option value="4">AKTU — Dr. A.P.J. Abdul Kalam Technical University, Lucknow</option><option value="5">Anna University — Anna University, Chennai</option><option value="6">KTU — APJ Abdul Kalam Technological University, Kerala</option><option value="7">MAKAUT — Maulana Abul Kalam Azad University of Technology, West Bengal</option><option value="8">JNTUH — Jawaharlal Nehru Technological University Hyderabad</option><option value="9">Delhi University — University of Delhi</option><option value="10">RGPV — Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal</option><option value="11">BPUT — Biju Patnaik University of Technology, Odisha</option><option value="12">Calcutta University — University of Calcutta</option><option value="13">VIT — Vellore Institute of Technology</option><option value="14">CBSE — Central Board of Secondary Education (Class 10 / 12)</option></select>
+<label for="scheme">Scheme / regulation</label>
+<select id="scheme" onchange="calc()"></select>
+<label for="cgpa">Your CGPA (out of 10)</label>
+<input type="number" id="cgpa" min="0" max="10" step="0.01" value="8.2" oninput="calc()">
+<button onclick="calc()">Calculate percentage</button>
+<div class="result" id="out"></div>
+<div class="muted" id="formula"></div>
+</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2902639928261996" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<h2>More student tools</h2>
+<div class="grid">
+<a class="tile" href="/student-tools/sgpa-calculator/"><b>SGPA Calculator</b>Work out a semester SGPA from subject grades &amp; credits</a>
+<a class="tile" href="/student-tools/attendance-calculator/"><b>Attendance Calculator</b>How many classes can you bunk and still hit 75%?</a>
+<a class="tile" href="/ielts-band-score-calculator/"><b>IELTS Band Calculator</b>Overall band, raw-score converter &amp; target planner</a>
+</div>
+<h2>CGPA to percentage by university</h2>
+<div class="grid"><a class="tile" href="/student-tools/vtu-cgpa-to-percentage/"><b>VTU CGPA to %</b>Visvesvaraya Technological University, Belagavi</a><a class="tile" href="/student-tools/mumbai-university-cgpa-to-percentage/"><b>Mumbai University CGPA to %</b>University of Mumbai</a><a class="tile" href="/student-tools/gtu-cgpa-to-percentage/"><b>GTU CGPA to %</b>Gujarat Technological University, Ahmedabad</a><a class="tile" href="/student-tools/sppu-cgpa-to-percentage/"><b>SPPU CGPA to %</b>Savitribai Phule Pune University, Pune</a><a class="tile" href="/student-tools/aktu-cgpa-to-percentage/"><b>AKTU CGPA to %</b>Dr. A.P.J. Abdul Kalam Technical University, Lucknow</a><a class="tile" href="/student-tools/anna-university-cgpa-to-percentage/"><b>Anna University CGPA to %</b>Anna University, Chennai</a><a class="tile" href="/student-tools/ktu-cgpa-to-percentage/"><b>KTU CGPA to %</b>APJ Abdul Kalam Technological University, Kerala</a><a class="tile" href="/student-tools/makaut-cgpa-to-percentage/"><b>MAKAUT CGPA to %</b>Maulana Abul Kalam Azad University of Technology, West Bengal</a><a class="tile" href="/student-tools/jntuh-cgpa-to-percentage/"><b>JNTUH CGPA to %</b>Jawaharlal Nehru Technological University Hyderabad</a><a class="tile" href="/student-tools/delhi-university-cgpa-to-percentage/"><b>Delhi University CGPA to %</b>University of Delhi</a><a class="tile" href="/student-tools/rgpv-cgpa-to-percentage/"><b>RGPV CGPA to %</b>Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal</a><a class="tile" href="/student-tools/bput-cgpa-to-percentage/"><b>BPUT CGPA to %</b>Biju Patnaik University of Technology, Odisha</a><a class="tile" href="/student-tools/calcutta-university-cgpa-to-percentage/"><b>Calcutta University CGPA to %</b>University of Calcutta</a><a class="tile" href="/student-tools/vit-cgpa-to-percentage/"><b>VIT CGPA to %</b>Vellore Institute of Technology</a><a class="tile" href="/student-tools/cbse-cgpa-to-percentage/"><b>CBSE CGPA to %</b>Central Board of Secondary Education (Class 10 / 12)</a></div>
+<h2>Why the formula matters</h2>
+<p>There is no single CGPA-to-percentage formula. CBSE uses × 9.5; many universities use × 10; others subtract 0.5 or 0.75 first. At 8.0 CGPA that is the difference between 72.5% and 80% — enough to cross a placement or eligibility cut-off. Always use the formula your own university publishes, and check it against your marksheet.</p>
+<script src="./cgpa.js"></script>
+<script>
+var DATA = [{"schemes": [["2015, 2018 & 2021 schemes", -0.75, 10.0], ["2022 scheme (PG)", 0.0, 10.0]], "expr": null}, {"schemes": [["Engineering (pre-2026 transcripts)", null, null]], "expr": "cgpa * 7.1 + 11"}, {"schemes": [["All schemes", -0.5, 10.0]], "expr": null}, {"schemes": [["CBCS 2019 pattern onwards", null, null], ["Older pattern", 0.0, 8.8]], "expr": "cgpa * 10 - 7.5"}, {"schemes": [["Revised B.Tech ordinance", 0.0, 10.0], ["Original 2018\u201319 ordinance", -0.75, 10.0]], "expr": null}, {"schemes": [["Regulations 2021 (R-2021)", 0.0, 10.0], ["Regulations 2018 and earlier", -0.75, 10.0]], "expr": null}, {"schemes": [["2019 & 2024 schemes", 0.0, 10.0], ["2015 scheme", -0.5, 10.0]], "expr": null}, {"schemes": [["DGPA (all programmes)", -0.75, 10.0]], "expr": null}, {"schemes": [["R18 & R22 regulations", -0.5, 10.0]], "expr": null}, {"schemes": [["UGCF 2022 (NEP 2020)", 0.0, 10.0], ["CBCS, before 2022", 0.0, 9.5]], "expr": null}, {"schemes": [["B.E. (all schemes)", 0.0, 10.0]], "expr": null}, {"schemes": [["All programmes", -0.5, 10.0]], "expr": null}, {"schemes": [["UG under CCF", 0.0, 10.0]], "expr": null}, {"schemes": [["All programmes", 0.0, 10.0]], "expr": null}, {"schemes": [["Class 10 / 12", 0.0, 9.5]], "expr": null}];
+function exprOf(ui, si){ var u=DATA[ui]; if(u.expr && si===0) return u.expr;
+  var s=u.schemes[si]; return s[1]===0 ? 'cgpa * '+s[2] : '(cgpa - '+Math.abs(s[1])+') * '+s[2]; }
+function syncScheme(){ var ui=+document.getElementById('uni').value;
+  var sel=document.getElementById('scheme');
+  sel.innerHTML=DATA[ui].schemes.map(function(s,i){ return '<option value="'+i+'">'+s[0]+'</option>'; }).join('');
+  calc(); }
+function calc(){ var ui=+document.getElementById('uni').value;
+  var si=+document.getElementById('scheme').value||0;
+  var v=parseFloat(document.getElementById('cgpa').value);
+  if(isNaN(v)||v<0||v>10){ document.getElementById('out').textContent='Enter a CGPA between 0 and 10.'; return; }
+  var e=exprOf(ui,si); var p=VQCGPA.convert(v,e);
+  document.getElementById('out').innerHTML=p.toFixed(1)+'% <small>for CGPA '+v.toFixed(2)+'</small>';
+  document.getElementById('formula').textContent='Formula: Percentage = '+e.replace(/cgpa/g,'CGPA');
+}
+syncScheme();
+</script>
+
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+</div>
+</body>
+</html>
