@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compress Image to 50KB — Free Online Photo Compressor</title>
+<meta name="description" content="Compress any image to exactly 50KB free, in your browser. The size most exam forms demand for photos and signatures. JPG, PNG, WebP in — a file at or under 50KB out.">
+<link rel="canonical" href="https://apps.visionquantech.com/compress-image-to-50kb/">
+<meta name="google-adsense-account" content="ca-pub-2902639928261996">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
+
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;color:#0A1428;background:#fff;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#2B5CE6}.top{font-size:14px;color:#5b6b82}.top a{text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lede{font-size:17px;color:#33415c}.muted{color:#5b6b82;font-size:14px}
+.card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
+button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+.result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
+.formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
+.tile:hover{border-color:#2B5CE6}.tile b{display:block;color:#2B5CE6}
+.faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
+footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
+.row{display:flex;gap:12px}.row>div{flex:1}
+@media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
+<h1>Compress Image to 50KB</h1>
+<p class="lede">Most exam forms (GATE, UPSC, railways, banking) demand a photo under 50KB — and a signature under 20KB. This tool compresses your photo to exactly 50KB or less, in your browser, without uploading it anywhere. Use the form-photo and signature presets for the exact pixel sizes forms ask for.</p>
+<div class="card">
+<label for="file">Choose an image (JPG, PNG or WebP — HEIC is not supported in browsers)</label>
+<input type="file" id="file" accept="image/jpeg,image/png,image/webp">
+<div class="row">
+<div><label for="target">Target size</label>
+<select id="target">
+<option value="100">100 KB</option>
+<option value="50" selected>50 KB</option>
+<option value="200">200 KB</option>
+<option value="custom">Custom…</option>
+</select></div>
+<div><label for="customKb">Custom target (KB)</label>
+<input type="number" id="customKb" min="5" max="5000" value="50"></div>
+</div>
+<p class="muted">Exam-form presets:</p>
+<div>
+<button class="sec" onclick="preset(50,200,230)">Form photo — 200×230 px, ≤50 KB</button>
+<button class="sec" onclick="preset(20,140,60)">Signature — 140×60 px, ≤20 KB</button>
+</div>
+<button onclick="run()">Compress image</button>
+<div class="muted" id="status"></div>
+<div class="result" id="out"></div>
+<div class="muted" id="det"></div>
+<p id="dl"></p>
+</div>
+<div class="note">Your image never leaves your device — compression runs entirely in your browser with the HTML canvas. Output is JPEG (PNG transparency is flattened onto white, which is what exam and government forms expect).</div>
+<h2>How it works</h2>
+<p>The tool binary-searches JPEG quality at full size, and only shrinks the pixel dimensions if even the lowest quality is still too big. The result is the largest file at or under your target — never above it. If a photo genuinely cannot reach the target (very detailed images at tiny targets), the tool says so instead of giving you an oversized file.</p>
+<div class="faq"><h2>Frequently asked questions</h2>
+<p><b>Will the compressed photo be accepted by exam forms?</b><br>Most Indian exam and government forms ask for a photo under a KB limit (often 20–50 KB) and sometimes a pixel size. Use the form-photo preset above — it sets both the pixels and the KB limit. Always check your form's exact rules.</p>
+<p><b>Does quality suffer?</b><br>The tool keeps the highest quality that still fits your target. A photo compressed to 100 KB from a 2 MB original is visibly fine on screen and on forms; it is not meant for large prints.</p>
+
+</div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2902639928261996" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<script src="./compress.js"></script>
+<script>
+var img=null, imgName='photo.jpg', origBytes=0, origW=0, origH=0;
+document.getElementById('file').addEventListener('change', function(e){
+  var f=e.target.files[0]; if(!f) return;
+  imgName=f.name.replace(/\.[^.]+$/, '')+'.jpg'; origBytes=f.size;
+  var url=URL.createObjectURL(f); var im=new Image();
+  im.onload=function(){ img=im; origW=im.naturalWidth; origH=im.naturalHeight;
+    document.getElementById('status').textContent='Loaded: '+f.name+' — '+origW+'×'+origH+' px, '+(origBytes/1024).toFixed(1)+' KB.'; };
+  im.onerror=function(){ document.getElementById('status').textContent='Could not read that file as an image (HEIC photos are not supported in browsers — convert to JPG first).'; };
+  im.src=url;
+});
+function preset(kb,mw,mh){ document.getElementById('target').value='custom'; document.getElementById('customKb').value=kb; window._maxW=mw; window._maxH=mh;
+  document.getElementById('status').textContent='Preset: max '+mw+'×'+mh+' px, ≤'+kb+' KB. Choose your image, then Compress.'; }
+function targetBytes(){ var t=document.getElementById('target').value;
+  var kb = t==='custom' ? parseFloat(document.getElementById('customKb').value) : parseFloat(t);
+  return Math.round(kb*1024); }
+async function run(){ if(!img){ document.getElementById('status').textContent='Choose an image first.'; return; }
+  var tb=targetBytes();
+  if(isNaN(tb)||tb<5120){ document.getElementById('status').textContent='Target must be at least 5 KB.'; return; }
+  document.getElementById('status').textContent='Compressing…';
+  var r=await VQCompress.compressToTarget(img, tb, null, window._maxW||0, window._maxH||0);
+  window._maxW=0; window._maxH=0;
+  if(r.error){ document.getElementById('out').textContent=''; document.getElementById('det').textContent=r.error; document.getElementById('status').textContent=''; return; }
+  document.getElementById('status').textContent='';
+  document.getElementById('out').innerHTML=(r.bytes/1024).toFixed(1)+' KB <small>— under your '+(tb/1024).toFixed(0)+' KB target</small>';
+  document.getElementById('det').textContent='Was '+(origBytes/1024).toFixed(1)+' KB at '+origW+'×'+origH+' px. Now '+r.width+'×'+r.height+' px, JPEG quality '+Math.round(r.quality*100)+'%.';
+  var a=document.createElement('a'); a.href=URL.createObjectURL(r.blob); a.download=imgName;
+  a.textContent='Download compressed image'; a.style.cssText='display:inline-block;margin-top:12px;font-weight:700';
+  var dl=document.getElementById('dl'); dl.innerHTML=''; dl.appendChild(a);
+}
+</script>
+
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+</div>
+</body>
+</html>
