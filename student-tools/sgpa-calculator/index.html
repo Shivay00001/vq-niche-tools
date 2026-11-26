@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGPA Calculator — Semester GPA from Grades & Credits</title>
+<meta name="description" content="Free SGPA calculator: enter subject grade points and credits to get your semester SGPA, then combine semester SGPAs into CGPA. Works in your browser.">
+<link rel="canonical" href="https://apps.visionquantech.com/student-tools/sgpa-calculator/">
+<meta name="google-adsense-account" content="ca-pub-2902639928261996">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
+
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;color:#0A1428;background:#fff;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#2B5CE6}.top{font-size:14px;color:#5b6b82}.top a{text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lede{font-size:17px;color:#33415c}.muted{color:#5b6b82;font-size:14px}
+.card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
+button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+.result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
+.formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
+.tile:hover{border-color:#2B5CE6}.tile b{display:block;color:#2B5CE6}
+.faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
+footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
+.row{display:flex;gap:12px}.row>div{flex:1}
+@media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
+<h1>SGPA Calculator</h1>
+<p class="lede">Work out a semester SGPA from your subject grades and credits. SGPA = &Sigma;(grade points &times; credits) &divide; &Sigma; credits.</p>
+<div class="card">
+<div id="rows"></div>
+<button class="sec" onclick="addRow()">+ Add subject</button>
+<button onclick="calc()">Calculate SGPA</button>
+<div class="result" id="out"></div>
+<div class="muted" id="det"></div>
+</div>
+<h2>CGPA from semester SGPAs</h2>
+<div class="card">
+<p class="muted">Enter each semester's SGPA. Add credits if you know them — CGPA is the credit-weighted average, as universities calculate it. Without credits it is a simple average.</p>
+<div id="srows"></div>
+<button class="sec" onclick="addSRow()">+ Add semester</button>
+<button onclick="calcCGPA()">Calculate CGPA</button>
+<div class="result" id="cout"></div>
+</div>
+<script src="../cgpa.js"></script>
+<script>
+var n=0;
+function rowHTML(i){ return '<div class="row" id="r'+i+'"><div><label>Grade points (0-10)</label><input type="number" class="gp" min="0" max="10" step="0.5" value="9"></div><div><label>Credits</label><input type="number" class="cr" min="0" step="0.5" value="4"></div></div>'; }
+function addRow(){ document.getElementById('rows').insertAdjacentHTML('beforeend', rowHTML(n++)); }
+function calc(){ var gps=Array.prototype.map.call(document.querySelectorAll('.gp'), function(e){ return parseFloat(e.value); });
+  var crs=Array.prototype.map.call(document.querySelectorAll('.cr'), function(e){ return parseFloat(e.value); });
+  var r=VQCGPA.sgpa(gps,crs);
+  if(r===null){ document.getElementById('out').textContent='Check your numbers — grade points 0-10, credits above 0.'; return; }
+  document.getElementById('out').textContent='SGPA '+r.toFixed(2);
+  document.getElementById('det').textContent='Sigma(grade points x credits) / Sigma credits'; }
+var m=0;
+function srowHTML(i){ return '<div class="row" id="s'+i+'"><div><label>Semester SGPA</label><input type="number" class="sg" min="0" max="10" step="0.01" value="8.5"></div><div><label>Credits (optional)</label><input type="number" class="sc" min="0" step="0.5" placeholder="leave blank"></div></div>'; }
+function addSRow(){ document.getElementById('srows').insertAdjacentHTML('beforeend', srowHTML(m++)); }
+function calcCGPA(){ var s=Array.prototype.map.call(document.querySelectorAll('.sg'), function(e){ return parseFloat(e.value); });
+  var c=Array.prototype.map.call(document.querySelectorAll('.sc'), function(e){ var v=parseFloat(e.value); return isNaN(v)?null:v; });
+  var r=VQCGPA.cgpaFromSgpa(s,c);
+  document.getElementById('cout').textContent = r===null ? 'Enter at least one SGPA.' : 'CGPA '+r.toFixed(2); }
+addRow(); addRow(); addRow(); addSRow(); addSRow(); calc();
+</script>
+
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+</div>
+</body>
+</html>
