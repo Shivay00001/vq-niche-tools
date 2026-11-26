@@ -4,8 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PTE Band Score Calculator — Overall Score from 4 Skills</title>
-<meta name="description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score. Works in your browser.">
+<meta name="description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
 <link rel="canonical" href="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
+<meta property="og:title" content="PTE Band Score Calculator — Overall Score from 4 Skills">
+<meta property="og:description" content="Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apps.visionquantech.com/pte-band-score-calculator/">
 <meta name="google-adsense-account" content="ca-pub-2902639928261996">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
 
@@ -18,10 +46,13 @@ h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32
 .card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
 label{display:block;font-weight:600;margin:14px 0 4px}
 input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+input[aria-invalid="true"],select[aria-invalid="true"]{border-color:#c0392b;background:#fdf2f2}
 button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
 button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #2B5CE6;outline-offset:2px}
 .result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
 .formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+.err{color:#c0392b;font-weight:600;margin:10px 0 0}
 table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
 .tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
@@ -29,45 +60,179 @@ table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #
 .faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
 footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
 .row{display:flex;gap:12px}.row>div{flex:1}
+.hist{list-style:none;padding:0;margin:12px 0}.hist li{padding:8px 0;border-bottom:1px solid #e6ebf3;font-size:15px}.hist li:last-child{border-bottom:0}
+details{margin:12px 0}details summary{cursor:pointer;font-weight:600;color:#2B5CE6}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap}.btnrow button{margin-top:12px}
 @media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "PTE Score Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://apps.visionquantech.com/pte-band-score-calculator/", "description": "Free PTE Academic score calculator: enter Listening, Reading, Writing and Speaking (10–90) to get your overall score, its IELTS equivalent (Pearson July…"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is the PTE overall score calculated?", "acceptedAnswer": {"@type": "Answer", "text": "It is the average of your four communicative skill scores (Listening, Reading, Writing, Speaking), reported as a whole number from 10 to 90. Pearson does not publish its exact rounding, so this calculator rounds the mean to the nearest whole number and labels the result an estimate."}}, {"@type": "Question", "name": "What PTE score equals IELTS 7.0?", "acceptedAnswer": {"@type": "Answer", "text": "Under Pearson's July 2025 concordance, PTE overall 63–70 equals IELTS 7.0. Note this changed from the old chart, where the range started at 65."}}, {"@type": "Question", "name": "What PTE score do I need for Australian PR?", "acceptedAnswer": {"@type": "Answer", "text": "For points, every skill matters, not just the overall: 79+ in all four skills is Superior English (20 points), 65+ in all four is Proficient (10 points), and 50+ in all four is Competent (0 points, but meets the threshold)."}}, {"@type": "Question", "name": "Is PTE easier than IELTS?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is objectively easier — PTE is fully computer-scored and suits fast typists and confident speakers, while IELTS suits people who prefer a human speaking examiner and paper-based reading. Compare your PTE overall to IELTS with the table above."}}, {"@type": "Question", "name": "Is my data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser; history is stored only in this device's localStorage and can be cleared with one tap."}}]}</script>
 </head>
 <body>
 <div class="wrap">
 <p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
 <h1>PTE Score Calculator</h1>
-<p class="lede">Work out your PTE Academic overall score from your four communicative skills. PTE scores each skill from 10 to 90; the overall score is the average of the four, reported as a whole number.</p>
+<p class="lede">Work out your PTE Academic overall score from your four communicative skills, see its IELTS equivalent and CEFR level, or plan what you need for a target score. PTE scores each skill from 10 to 90; the overall score is the average of the four, reported as a whole number.</p>
+
 <div class="card">
 <div class="row">
-<div><label for="pl">Listening (10–90)</label><input type="number" id="pl" min="10" max="90" value="70"></div>
-<div><label for="pr">Reading (10–90)</label><input type="number" id="pr" min="10" max="90" value="65"></div>
+<div><label for="pl">Listening (10–90)</label><input type="number" id="pl" min="10" max="90" step="1" value="70" aria-describedby="calcerr"></div>
+<div><label for="pr">Reading (10–90)</label><input type="number" id="pr" min="10" max="90" step="1" value="65" aria-describedby="calcerr"></div>
 </div>
 <div class="row">
-<div><label for="pw">Writing (10–90)</label><input type="number" id="pw" min="10" max="90" value="68"></div>
-<div><label for="ps">Speaking (10–90)</label><input type="number" id="ps" min="10" max="90" value="72"></div>
+<div><label for="pw">Writing (10–90)</label><input type="number" id="pw" min="10" max="90" step="1" value="68" aria-describedby="calcerr"></div>
+<div><label for="ps">Speaking (10–90)</label><input type="number" id="ps" min="10" max="90" step="1" value="72" aria-describedby="calcerr"></div>
 </div>
 <button onclick="calc()">Calculate overall score</button>
-<div class="result" id="out"></div>
+<p class="err" id="calcerr" aria-live="polite"></p>
+<div class="result" id="out" aria-live="polite"></div>
 <div class="muted" id="det"></div>
+<div class="btnrow">
+<button class="sec" onclick="copyResult()">Copy result</button>
+<button class="sec" onclick="shareResult()">Share on WhatsApp</button>
 </div>
-<div class="note">PTE does not publish its exact internal rounding, so this calculator uses the standard approximation: the mean of the four communicative skills, rounded to the nearest whole number. Treat the result as an estimate of what your score report will show.</div>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Target planner — what must I score?</h3>
+<p class="muted">Enter your target overall score and the three skill scores you already have. The planner tells you the minimum score you need in the fourth skill.</p>
+<div class="row">
+<div><label for="tgt">Target overall score (10–90)</label><input type="number" id="tgt" min="10" max="90" step="1" value="65" aria-describedby="planerr"></div>
+<div><label for="q1">Known skill 1 (10–90)</label><input type="number" class="k" id="q1" min="10" max="90" step="1" value="60" aria-describedby="planerr"></div>
+</div>
+<div class="row">
+<div><label for="q2">Known skill 2 (10–90)</label><input type="number" class="k" id="q2" min="10" max="90" step="1" value="60" aria-describedby="planerr"></div>
+<div><label for="q3">Known skill 3 (10–90)</label><input type="number" class="k" id="q3" min="10" max="90" step="1" value="60" aria-describedby="planerr"></div>
+</div>
+<button onclick="calcPlan()">What do I need?</button>
+<p class="err" id="planerr" aria-live="polite"></p>
+<div class="result" id="pout" aria-live="polite"></div>
+<div class="muted" id="pdet"></div>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Recent calculations</h3>
+<div id="hist"></div>
+<button class="sec" onclick="clearHist()">Clear history</button>
+</div>
+
+<div class="note">PTE does not publish its exact internal rounding, so this calculator uses the standard approximation: the mean of the four communicative skills, rounded to the nearest whole number. Treat the result as an estimate of what your score report will show. The IELTS equivalent uses Pearson's published concordance (July 2025) — a concordance is approximate and does not change any organisation's own score requirements.</div>
+
 <h2>What the score means</h2>
-<table><tr><th>Overall</th><th>Roughly</th></tr>
-<tr><td>79–90</td><td>Very high — 20 points for Australian PR; top university requirements</td></tr>
-<tr><td>65–78</td><td>Competent — most university and visa requirements sit here</td></tr>
-<tr><td>50–64</td><td>Moderate — many diploma and work-visa minimums</td></tr>
-<tr><td>36–49</td><td>Basic — below most visa thresholds</td></tr>
-<tr><td>10–35</td><td>Low — well below requirements</td></tr></table>
+<table><tr><th>Overall</th><th>IELTS equivalent*</th><th>CEFR</th><th>Meaning</th></tr>
+<tr><td>90</td><td>9.0</td><td>C2</td><td>Expert — maximum score</td></tr>
+<tr><td>86–89</td><td>8.5</td><td>C2</td><td>Very high</td></tr>
+<tr><td>79–85</td><td>8.0</td><td>C1–C2</td><td>Superior English — 20 points for Australian PR (needs 79+ in every skill)</td></tr>
+<tr><td>71–78</td><td>7.5</td><td>B2–C1</td><td>Very good</td></tr>
+<tr><td>63–70</td><td>7.0</td><td>B2</td><td>Good — most university requirements sit here and above. 65+ in every skill is Proficient English (10 Australia points)</td></tr>
+<tr><td>55–62</td><td>6.5</td><td>B1–B2</td><td>Competent-plus</td></tr>
+<tr><td>50–54</td><td>6.0</td><td>B1</td><td>Competent English — meets the basic threshold for many visas</td></tr>
+<tr><td>47–49</td><td>6.0</td><td>B1</td><td>Moderate</td></tr>
+<tr><td>39–46</td><td>5.5</td><td>A2–B1</td><td>Modest</td></tr>
+<tr><td>31–38</td><td>5.0</td><td>A2</td><td>Basic</td></tr>
+<tr><td>24–30</td><td>4.5</td><td>A1–A2</td><td>Limited</td></tr>
+<tr><td>10–23</td><td>Below 4.5</td><td>Below A2</td><td>Well below requirements</td></tr></table>
+<p class="muted">*IELTS equivalents from Pearson, "Establishing score concordance between the enhanced PTE Academic and IELTS Academic", July 2025, Table 8 (overall scores). Note the July 2025 update moved several thresholds — PTE 65 is now the start of IELTS 7.0 on the old chart, but 63 on the new one.</p>
+
+<h2>Section-wise tips</h2>
+<ul>
+<li><b>Speaking:</b> The largest score driver — Read Aloud and Repeat Sentence feed both Speaking and Listening. Speak at a natural pace and do not pause mid-sentence; the computer scores fluency strictly.</li>
+<li><b>Writing:</b> Summarize Written Text and Essay both count toward Writing and Reading. Use a clear structure, stay on topic, and check spelling — written discourse is scored separately.</li>
+<li><b>Reading:</b> Fill in the Blanks (reading &amp; writing) carries the most weight. Build academic vocabulary and practise scanning for the missing word's grammar, not just its meaning.</li>
+<li><b>Listening:</b> Summarize Spoken Text and Write from Dictation feed both Listening and Writing. Write from Dictation is the single highest-weight task — practise typing exactly what you hear.</li>
+</ul>
+
+<h2>How it works</h2>
+<ol>
+<li>Enter your four skill scores (10–90 each) and press <b>Calculate overall score</b> — the mean is rounded to the nearest whole number.</li>
+<li>The result shows your overall score, its IELTS equivalent from Pearson's July 2025 concordance, your CEFR level, and your Australia PR English points (based on your lowest skill).</li>
+<li>Or set a target overall score plus three known skills and the planner tells you the minimum fourth-skill score you need.</li>
+<li>Every overall-score calculation is saved in <b>Recent calculations</b> on this device only.</li>
+</ol>
+
+<h2>Frequently asked questions</h2>
+<div class="faq">
+<p><b>How is the PTE overall score calculated?</b><br>It is the average of your four communicative skill scores (Listening, Reading, Writing, Speaking), reported as a whole number from 10 to 90. Pearson does not publish its exact rounding, so this calculator rounds the mean to the nearest whole number and labels the result an estimate.</p>
+<p><b>What PTE score equals IELTS 7.0?</b><br>Under Pearson's July 2025 concordance, PTE overall 63–70 equals IELTS 7.0. Note this changed from the old chart, where the range started at 65.</p>
+<p><b>What PTE score do I need for Australian PR?</b><br>For points, every skill matters, not just the overall: 79+ in all four skills is Superior English (20 points), 65+ in all four is Proficient (10 points), and 50+ in all four is Competent (0 points, but meets the threshold).</p>
+<p><b>Is PTE easier than IELTS?</b><br>Neither is objectively easier — PTE is fully computer-scored and suits fast typists and confident speakers, while IELTS suits people who prefer a human speaking examiner and paper-based reading. Compare your PTE overall to IELTS with the table above.</p>
+<p><b>Is my data uploaded anywhere?</b><br>No. Everything runs in your browser; history is stored only in this device's localStorage and can be cleared with one tap.</p>
+</div>
+
+<h2>Related tools</h2>
+<div class="grid">
+<a class="tile" href="/ielts-band-score-calculator/"><b>IELTS Band Score Calculator</b>Overall band with official rounding, raw-score tables and target planner.</a>
+<a class="tile" href="/student-tools/sgpa-calculator/"><b>SGPA Calculator</b>Semester GPA from your subject grades and credits.</a>
+<a class="tile" href="/student-tools/attendance-calculator/"><b>Attendance Calculator</b>How many classes you can miss and still stay above the minimum.</a>
+<a class="tile" href="/pdf-tools/"><b>PDF Tools</b>Merge, split, compress and convert PDFs — free, in your browser.</a>
+</div>
+
+__AD__
+<script src="./pte.js"></script>
+<script src="./vq-history.js"></script>
 <script>
-function calc(){ var v=['pl','pr','pw','ps'].map(function(id){ return parseFloat(document.getElementById(id).value); });
-  if(v.some(function(x){ return isNaN(x)||x<10||x>90; })){ document.getElementById('out').textContent='Enter four scores between 10 and 90.'; return; }
-  var avg=(v[0]+v[1]+v[2]+v[3])/4; var ov=Math.round(avg);
+var HIST_KEY='vq-pte-history';
+function nowStr(){ return new Date().toLocaleString(); }
+function record(overall, detail){ VQHistory.save(HIST_KEY, { overall: overall, detail: detail, time: nowStr() }); VQHistory.render(HIST_KEY, document.getElementById('hist')); }
+function clearHist(){ VQHistory.clear(HIST_KEY); VQHistory.render(HIST_KEY, document.getElementById('hist')); }
+function readScores(ids, errEl){
+  var vals=[], bad=false;
+  ids.forEach(function(id){
+    var el=document.getElementById(id);
+    el.removeAttribute('aria-invalid');
+    var v=parseFloat(el.value);
+    if(el.value==='' || isNaN(v) || v<10 || v>90 || Math.floor(v)!==v){ el.setAttribute('aria-invalid','true'); bad=true; }
+    vals.push(v);
+  });
+  if(bad){ errEl.textContent='Enter whole-number scores between 10 and 90 in every field.'; var first=document.querySelector('[aria-invalid="true"]'); if(first) first.focus(); return null; }
+  errEl.textContent='';
+  return vals;
+}
+function resultText(){
+  return document.getElementById('out').textContent + ' — ' + document.getElementById('det').textContent;
+}
+function copyResult(){
+  var txt=resultText(); if(!document.getElementById('out').textContent){ return; }
+  function done(){ var b=document.querySelector('[onclick="copyResult()"]'); if(b){ b.textContent='Copied!'; setTimeout(function(){ b.textContent='Copy result'; },1500); } }
+  if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt); done(); }); }
+  else { fallbackCopy(txt); done(); }
+}
+function fallbackCopy(txt){ var t=document.createElement('textarea'); t.value=txt; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); }catch(e){} document.body.removeChild(t); }
+function shareResult(){
+  if(!document.getElementById('out').textContent){ return; }
+  window.open('https://wa.me/?text='+encodeURIComponent('My PTE result (VisionQuantech calculator): '+resultText()), '_blank', 'noopener');
+}
+function calc(recordIt){
+  var v=readScores(['pl','pr','pw','ps'], document.getElementById('calcerr'));
+  if(!v){ document.getElementById('out').textContent=''; document.getElementById('det').textContent=''; return; }
+  var avg=(v[0]+v[1]+v[2]+v[3])/4;
+  var ov=VQPTE.overallScore(v[0],v[1],v[2],v[3]);
+  var ie=VQPTE.ieltsEquivalent(ov);
+  var pts=VQPTE.australiaPoints(v[0],v[1],v[2],v[3]);
   document.getElementById('out').textContent='Overall score '+ov;
-  document.getElementById('det').textContent='Average of the four skills: '+avg.toFixed(1)+' → '+ov+'.'; }
-calc();
+  document.getElementById('det').textContent='Average of the four skills: '+avg.toFixed(1)+' → '+ov+'. IELTS equivalent: '+(ie===null?'below 4.5':ie.toFixed(1))+' (Pearson July 2025 concordance). CEFR: '+VQPTE.cefr(ov)+'. Australia: '+(pts?pts.level+' — '+pts.points+' points': 'below Competent English — no points')+'.';
+  if(recordIt!==false) record('Overall '+ov, 'L '+v[0]+' · R '+v[1]+' · W '+v[2]+' · S '+v[3]+' (avg '+avg.toFixed(1)+', IELTS ≈ '+(ie===null?'below 4.5':ie.toFixed(1))+')');
+}
+function calcPlan(){
+  var tgtEl=document.getElementById('tgt');
+  var err=document.getElementById('planerr');
+  var tgt=parseFloat(tgtEl.value);
+  tgtEl.removeAttribute('aria-invalid');
+  if(tgtEl.value==='' || isNaN(tgt) || tgt<10 || tgt>90 || Math.floor(tgt)!==tgt){
+    err.textContent='Enter a whole-number target overall score between 10 and 90.';
+    tgtEl.setAttribute('aria-invalid','true'); tgtEl.focus(); return;
+  }
+  var k=readScores(['q1','q2','q3'], err);
+  if(!k){ document.getElementById('pout').textContent=''; document.getElementById('pdet').textContent=''; return; }
+  var need=VQPTE.requiredFourth(tgt,k);
+  document.getElementById('pout').textContent = need===null ? 'Not possible — even a 90 in the fourth skill cannot reach '+tgt+'.' : 'You need at least '+need+' in the fourth skill.';
+  document.getElementById('pdet').textContent = need===null ? 'Raise one of your known scores, or lower the target.' : 'With '+k.join(', ')+' and '+need+', your overall reaches '+tgt+'.';
+}
+VQHistory.render(HIST_KEY, document.getElementById('hist'));
+calc(false);
 </script>
 
-<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. The IELTS equivalent uses Pearson's published July 2025 concordance; the overall-score rounding is the standard approximation, as Pearson does not publish its exact internal rounding. Always verify against your official PTE score report before a formal submission.</footer>
 </div>
 </body>
 </html>
