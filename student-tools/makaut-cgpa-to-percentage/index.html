@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAKAUT CGPA to Percentage Calculator — (CGPA − 0.75) × 10</title>
+<meta name="description" content="Convert MAKAUT CGPA to percentage with the official formula ((CGPA − 0.75) × 10). Free, instant, works in your browser. Includes conversion table and worked examples.">
+<link rel="canonical" href="https://apps.visionquantech.com/student-tools/makaut-cgpa-to-percentage/">
+<meta name="google-adsense-account" content="ca-pub-2902639928261996">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2902639928261996" crossorigin="anonymous"></script>
+
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;color:#0A1428;background:#fff;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#2B5CE6}.top{font-size:14px;color:#5b6b82}.top a{text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:12px 0 8px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px;margin:24px 0 6px}
+.lede{font-size:17px;color:#33415c}.muted{color:#5b6b82;font-size:14px}
+.card{border:1px solid #dbe2ee;border-radius:12px;padding:20px;margin:20px 0;background:#f8fafd}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input[type=number],input[type=text],select{width:100%;padding:11px 12px;border:1px solid #b9c4d6;border-radius:8px;font-size:16px;background:#fff}
+button{background:#2B5CE6;color:#fff;border:0;border-radius:8px;padding:12px 20px;font-size:16px;cursor:pointer;margin-top:16px}
+button.sec{background:#fff;color:#2B5CE6;border:1px solid #2B5CE6}
+.result{font-size:22px;font-weight:700;margin:16px 0 4px}.result small{font-size:15px;font-weight:400;color:#33415c}
+.formula{background:#eef3fe;border-left:4px solid #2B5CE6;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #dbe2ee;padding:8px 10px;text-align:left;font-size:15px}th{background:#eef3fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid #dbe2ee;border-radius:10px;padding:14px;text-decoration:none;color:#0A1428;display:block}
+.tile:hover{border-color:#2B5CE6}.tile b{display:block;color:#2B5CE6}
+.faq p{margin:6px 0}.note{background:#fff8e6;border:1px solid #f2d38a;border-radius:8px;padding:12px 14px;font-size:14px;margin:16px 0}
+footer{margin-top:48px;border-top:1px solid #dbe2ee;padding-top:16px;font-size:13px;color:#5b6b82}
+.row{display:flex;gap:12px}.row>div{flex:1}
+@media(max-width:640px){h1{font-size:24px}.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="top"><a href="https://apps.visionquantech.com/">Free Tools</a> &rsaquo; <a href="/student-tools/">Student Tools</a></p>
+<h1>MAKAUT CGPA to Percentage Calculator</h1>
+<p class="lede">MAKAUT (formerly WBUT) students enter their DGPA — the university's own table converts it with (DGPA − 0.75) × 10. The fit is exact at every printed point of the university table.</p>
+<div class="card">
+<label for="cgpa">Your CGPA (out of 10)</label>
+<input type="number" id="cgpa" min="0" max="10" step="0.01" value="8.2" oninput="calc()">
+
+<button onclick="calc()">Calculate percentage</button>
+<div class="result" id="out"></div>
+<div class="muted" id="formula"></div>
+</div>
+<div class="formula"><b>Formula:</b> Percentage = (CGPA − 0.75) × 10 <span class="muted">(DGPA (all programmes))</span></div>
+<div class="note">MAKAUT prints a DGPA-to-percentage table (Controller of Examinations notice COE/MAKAUT,WB/2021-22/0357). The table is exactly matched by (DGPA − 0.75) × 10 — for example DGPA 8.25 → 75%. Enter your DGPA, not SGPA.</div>
+<h2>Worked example</h2>
+<p>DGPA (all programmes): 8.2 CGPA → 74.5%</p>
+<h2>Conversion table</h2>
+<table><tr><th>CGPA</th><th>Percentage</th></tr><tr><td>5.0</td><td>42.5%</td></tr><tr><td>5.5</td><td>47.5%</td></tr><tr><td>6.0</td><td>52.5%</td></tr><tr><td>6.5</td><td>57.5%</td></tr><tr><td>7.0</td><td>62.5%</td></tr><tr><td>7.5</td><td>67.5%</td></tr><tr><td>8.0</td><td>72.5%</td></tr><tr><td>8.5</td><td>77.5%</td></tr><tr><td>9.0</td><td>82.5%</td></tr><tr><td>9.5</td><td>87.5%</td></tr><tr><td>10.0</td><td>92.5%</td></tr></table>
+<h2>What class is my percentage?</h2>
+<p>Most Indian universities use roughly: 75% and above — First Class with Distinction; 60–75% — First Class; 50–60% — Second Class; below 50% — Pass. These bands are indicative — your university's own rules decide the class on your degree.</p>
+<div class="faq"><h2>Frequently asked questions</h2>
+<p><b>Why does the same CGPA give a different percentage at another university?</b><br>Each university publishes its own conversion. MAKAUT uses (CGPA − 0.75) × 10; another university may use a different offset or none at all.</p>
+<p><b>Is this the official percentage for my degree?</b><br>The formula above is the published conversion for MAKAUT. For anything legally binding — a job verification, visa or PSU application — use the percentage on your transcript or a conversion certificate from the university.</p>
+<p><b>What CGPA do I need for 60%?</b><br>Use the target box below — the calculator works backwards too.</p></div>
+<div class="card"><label for="target">Target percentage — what CGPA do I need?</label>
+<input type="number" id="target" min="0" max="100" step="0.1" value="60" oninput="rev()">
+<div class="result" id="revout" style="font-size:18px"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2902639928261996" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+<h2>Other universities</h2>
+<div class="grid"><a class="tile" href="/student-tools/vtu-cgpa-to-percentage/"><b>VTU</b>VTU CGPA to Percentage</a><a class="tile" href="/student-tools/mumbai-university-cgpa-to-percentage/"><b>Mumbai University</b>Mumbai University CGPA to Percentage</a><a class="tile" href="/student-tools/gtu-cgpa-to-percentage/"><b>GTU</b>GTU CGPA to Percentage</a><a class="tile" href="/student-tools/sppu-cgpa-to-percentage/"><b>SPPU</b>SPPU CGPA to Percentage</a><a class="tile" href="/student-tools/aktu-cgpa-to-percentage/"><b>AKTU</b>AKTU CGPA to Percentage</a><a class="tile" href="/student-tools/anna-university-cgpa-to-percentage/"><b>Anna University</b>Anna University CGPA to Percentage</a><a class="tile" href="/student-tools/ktu-cgpa-to-percentage/"><b>KTU</b>KTU CGPA to Percentage</a><a class="tile" href="/student-tools/jntuh-cgpa-to-percentage/"><b>JNTUH</b>JNTUH CGPA to Percentage</a><a class="tile" href="/student-tools/delhi-university-cgpa-to-percentage/"><b>Delhi University</b>Delhi University CGPA to Percentage</a><a class="tile" href="/student-tools/rgpv-cgpa-to-percentage/"><b>RGPV</b>RGPV CGPA to Percentage</a><a class="tile" href="/student-tools/bput-cgpa-to-percentage/"><b>BPUT</b>BPUT CGPA to Percentage</a><a class="tile" href="/student-tools/calcutta-university-cgpa-to-percentage/"><b>Calcutta University</b>Calcutta University CGPA to Percentage</a><a class="tile" href="/student-tools/vit-cgpa-to-percentage/"><b>VIT</b>VIT CGPA to Percentage</a><a class="tile" href="/student-tools/cbse-cgpa-to-percentage/"><b>CBSE</b>CBSE CGPA to Percentage</a></div>
+<script src="../cgpa.js"></script>
+<script>
+var EXPRS = ["(cgpa - 0.75) * 10"];
+function expr(){ var s=document.getElementById('scheme'); return s ? EXPRS[+s.selectedIndex] : EXPRS[0]; }
+function calc(){ var v=parseFloat(document.getElementById('cgpa').value);
+  if(isNaN(v)||v<0||v>10){ document.getElementById('out').textContent='Enter a CGPA between 0 and 10.'; return; }
+  var p=VQCGPA.convert(v, expr());
+  document.getElementById('out').innerHTML=p.toFixed(1)+'% <small>for CGPA '+v.toFixed(2)+'</small>';
+  document.getElementById('formula').textContent='Formula: Percentage = '+expr().replace(/cgpa/g,'CGPA');
+}
+function rev(){ var t=parseFloat(document.getElementById('target').value);
+  if(isNaN(t)){ document.getElementById('revout').textContent=''; return; }
+  var c=VQCGPA.reverse(t, expr());
+  document.getElementById('revout').textContent = c===null ? 'Not reachable with this formula.' : 'You need CGPA '+c.toFixed(2)+' for '+t+'%.';
+}
+calc(); rev();
+</script>
+
+<footer>Free tool by VisionQuantech. Runs entirely in your browser &mdash; nothing you enter is uploaded or stored. Formulas are the universities' published conversions; always verify against your marksheet or conversion certificate before a formal submission.</footer>
+</div>
+</body>
+</html>
